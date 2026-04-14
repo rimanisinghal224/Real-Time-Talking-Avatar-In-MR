@@ -12,8 +12,11 @@ public class WaveDetector : MonoBehaviour
         float currentX = rightHand.position.x;
         float movement = Mathf.Abs(currentX - lastX);
 
+        Debug.Log("Movement: " + movement);
+
         if (movement > 0.05f)
         {
+            Debug.Log("WAVE TRIGGERED");
             animator.SetTrigger("Wave");
         }
 
